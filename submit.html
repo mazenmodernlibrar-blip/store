@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>اعرض منتجك - Reda</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <header></header>
+  <main class="container">
+    <section class="submit-section">
+      <h2>اعرض منتجك</h2>
+      <form id="productForm" action="submit.php" method="POST" enctype="multipart/form-data" class="product-form">
+        <label class="field">
+          <span>صورة المنتج</span>
+          <input type="file" name="product_image" id="product_image" accept="image/*" required />
+          <img id="preview" alt="معاينة الصورة" style="display:none; max-width:200px; margin-top:8px; border-radius:8px;" />
+        </label>
+
+        <label class="field">
+          <span>اسم المنتج</span>
+          <input type="text" name="name" required />
+        </label>
+
+        <label class="field">
+          <span>السعر</span>
+          <input type="number" name="price" step="0.01" required />
+        </label>
+
+        <label class="field">
+          <span>المدينة</span>
+          <input type="text" name="city" required />
+        </label>
+
+        <label class="field">
+          <span>وصف المنتج</span>
+          <textarea name="description" rows="4"></textarea>
+        </label>
+
+        <label class="field">
+          <span>معلومات الاتصال</span>
+          <input type="text" name="contact" required />
+        </label>
+
+        <button type="submit" class="btn">إرسال</button>
+      </form>
+    </section>
+  </main>
+  <script src="JS/submit.js"></script>
+</body>
+</html>
